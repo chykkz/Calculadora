@@ -21,4 +21,4 @@ cd calculadora
 
 ## Autor
 
-**Chykz** · [@aguuskkk](https://github.com/chykkz)
+**Chykz** · [@chykkz](https://github.com/chykkz)
