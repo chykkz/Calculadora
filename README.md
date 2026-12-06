@@ -10,7 +10,7 @@ Una calculadora simple y funcional hecha en HTML, CSS y JavaScript. Sin framewor
 
 ## Demo
 
-[Ver en vivo](https://aguuskkk.github.io/Calculadora/)
+[Ver en vivo](https://chykkz.github.io/Calculadora/)
 
 ## Instalación
 
@@ -21,4 +21,4 @@ cd calculadora
 
 ## Autor
 
-**Agustin** · [@aguuskkk](https://github.com/aguuskkk)
+**Chykz** · [@aguuskkk](https://github.com/chykkz)
